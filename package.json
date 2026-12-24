@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
+    "dev": "vite",
     "api": "node --env-file-if-exists=.env.server server/index.ts",
-    "start": "node init && node --env-file-if-exists=.env.server server/index.ts",
-    "build": "node init && tsc -b && vite build",
+    "start": "node --env-file-if-exists=.env.server server/index.ts",
+    "build": "tsc -b && vite build",
     "lint": "oxlint",
     "test": "tsx --tsconfig tsconfig.app.json --test tests/*.test.ts",
     "preview": "vite preview"
