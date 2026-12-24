@@ -11,7 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
-!.env.example
+
 !.env.server.example
 *.zip
 *.bundle
@@ -38,3 +38,7 @@ STATUS.md
 BLOCKERS.md
 digest.txt
 config.bat
+
+.env
+.env.*
+!.env.example
